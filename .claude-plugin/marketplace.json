@@ -1,0 +1,13 @@
+{
+  "name": "busy-hummingbird",
+  "owner": {
+    "name": "Hyphysaurus"
+  },
+  "plugins": [
+    {
+      "name": "busy-hummingbird",
+      "source": "./",
+      "description": "A pixel hummingbird and a living valley that act out what Claude is doing"
+    }
+  ]
+}

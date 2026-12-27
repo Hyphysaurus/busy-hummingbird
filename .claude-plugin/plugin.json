@@ -1,0 +1,6 @@
+{
+  "name": "busy-hummingbird",
+  "version": "0.2.0",
+  "description": "A pixel hummingbird that acts out what Claude is doing, and a living valley (/valley) where every animal has a job and every edit plants a flower.",
+  "types": "./types/index.d.ts"
+}
